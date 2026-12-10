@@ -1,5 +1,11 @@
 # protoc-gen-go-wasmjs
 
+> **Moved.** This generator now lives in [panyam/protokit](https://github.com/panyam/protokit/tree/main/wasmjs) as the Go module `github.com/panyam/protokit/wasmjs`. This repo is archived and gets no more releases.
+>
+> - Imports: `github.com/panyam/protoc-gen-go-wasmjs/...` becomes `github.com/panyam/protokit/wasmjs/...`.
+> - Install: `go install github.com/panyam/protokit/wasmjs/cmd/protoc-gen-go-wasmjs-go@latest`.
+> - Annotations on BSR: `buf.build/protokit/wasmjs`. The proto package and import paths are unchanged.
+
 **protoc-gen-go-wasmjs** is a [Protocol Buffers](https://protobuf.dev) compiler plugin that generates WASM bindings and TypeScript clients for your gRPC services, enabling local-first applications that can run the same service logic in both server and browser environments.
 
 It generates flexible WASM exports and TypeScript clients from your protobuf services, allowing you to deploy identical business logic as WebAssembly modules in the browser or as traditional gRPC servers with full dependency injection control.
